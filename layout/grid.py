@@ -127,7 +127,7 @@ class Grid(QWidget):
     widget.setObjectName("grid_frame")
     widget.setFixedSize(self.getFrameSize())
     widget.setStyleSheet("#grid_frame { background: %s; border: 1px solid %s }" % (Theme.foreground, Theme.border))
-    widget.doubleClicked.connect(lambda: self.onFrameClicked.emit(self.frames.index(widget)))
+    widget.clicked.connect(lambda: self.onFrameClicked.emit(self.frames.index(widget)))
     
     return widget
   
